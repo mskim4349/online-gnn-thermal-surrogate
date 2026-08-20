@@ -1,0 +1,20 @@
+# BSMS-GNN surrogate — Python dependencies.
+#
+# The versions below are the ones used for the results in the paper. Newer
+# versions generally work; the CUDA build of PyTorch must match your local
+# CUDA toolkit. Install PyTorch and PyTorch Geometric first, following their
+# official instructions for your platform/CUDA version, then the rest.
+#
+#   PyTorch 2.8.0  (CUDA 12.8 build) — https://pytorch.org/get-started/
+#   PyG     2.7.0                    — https://pytorch-geometric.readthedocs.io/
+#
+# This package does NOT require DOLFINx, gmsh, or Docker. Those are only needed
+# to *generate* the FEM datasets, which is done by the companion package
+# `transient_heat_fem_dataset`. Here the FEM data is consumed as pre-computed
+# HDF5 files (see README, "Data").
+
+torch==2.8.0
+torch_geometric==2.7.0
+numpy>=1.24
+h5py>=3.8
+tqdm>=4.65

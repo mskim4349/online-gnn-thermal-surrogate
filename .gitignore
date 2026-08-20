@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+runs/
+*.egg-info/
+.ipynb_checkpoints/
+sample_data/_demo_*/
+.DS_Store

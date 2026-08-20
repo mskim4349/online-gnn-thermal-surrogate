@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the associated paper."
+title: "online-gnn-thermal-surrogate: label-free online training of GNN surrogates for transient heat transfer with a moving heat source"
+authors:
+  - family-names: Kim
+    given-names: Myung-Sung
+    email: ms.kim@unist.ac.kr
+    affiliation: "Ulsan National Institute of Science and Technology (UNIST)"
+  - family-names: Chung
+    given-names: Hayoung
+    email: hychung@unist.ac.kr
+    affiliation: "Ulsan National Institute of Science and Technology (UNIST)"
+license: MIT
+type: software
+repository-code: "https://github.com/mskim4349/online-gnn-thermal-surrogate"
+keywords:
+  - graph neural network
+  - surrogate model
+  - label-free training
+  - physics-informed
+  - transient heat transfer
+  - moving heat source
+  - finite element
+preferred-citation:
+  type: article
+  title: "Label-Free Online Training of GNN Surrogates for Transient Heat Transfer with a Moving Heat Source"
+  authors:
+    - family-names: Kim
+      given-names: Myung-Sung
+    - family-names: Chung
+      given-names: Hayoung
+  year: 2026
+  journal: "Applied Thermal Engineering"
+  notes: "Under review. Volume, pages, and DOI will be added upon acceptance."
+references:
+  - type: conference-paper
+    title: "Efficient Learning of Mesh-Based Physical Simulation with Bi-Stride Multi-Scale Graph Neural Network"
+    authors:
+      - family-names: Cao
+        given-names: Yadi
+      - family-names: Chai
+        given-names: Menglei
+      - family-names: Li
+        given-names: Minchen
+      - family-names: Jiang
+        given-names: Chenfanfu
+    year: 2023
+    collection-title: "International Conference on Machine Learning (ICML)"
