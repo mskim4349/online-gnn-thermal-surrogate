@@ -9,6 +9,8 @@ Reference implementation for:
 Companion repository: [`transient-heat-transfer-fem`](https://github.com/mskim4349/transient-heat-transfer-fem)
 — the FEM dataset generator used to produce the training and validation data.
 
+Project page with figures and videos: <https://mskim4349.github.io/research/ai/>
+
 A Bi-Stride Multi-Scale Graph Neural Network (BSMS-GNN) surrogate for transient
 line-heating (flame / weld) heat conduction on steel plates, in 2D and 3D. The
 surrogate predicts the full nodal temperature field autoregressively over time
